@@ -14,4 +14,4 @@ export const assets ={
     parcel_icon
 }
 
-export const url = 'https://food-delivery-backend-fkz8.onrender.com'
+export const url = 'https://food-delivery-vpg7.onrender.com'
